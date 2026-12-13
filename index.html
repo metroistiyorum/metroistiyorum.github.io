@@ -180,6 +180,18 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
 .tarihce-madde::before { content: ""; position: absolute; left: 2px; top: 6px; width: 7px; height: 7px; border-radius: 50%; background-color: #34495e; }
 .tarihce-madde:last-child { margin-bottom: 0; }
 .tarihce-madde strong { color: #111; }
+#fizibiliteIbbAltKollar {
+    transform: translateY(calc(-50% - 90px)) translateX(10px) !important;
+    transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out !important;
+}
+
+#fizibiliteIbbAltKollar.acik {
+    transform: translateY(calc(-50% - 90px)) translateX(0) !important;
+}
+
+#fizibiliteIbbAltKollar::after {
+    top: calc(50% + 90px) !important;
+}    
 .sol-panel-kart { display: flex; flex-direction: column; gap: 2px; } .sol-panel-kart:not(:last-child) { padding-bottom: 14px; border-bottom: 2px solid #e5e5e5; }
 .sol-panel-baslik { font-size: 19px; font-weight: bold; margin-bottom: 12px; display: flex; align-items: center; gap: 10px; line-height: 1.3; } .sol-panel-rozet { display: inline-block; padding: 4px 10px; color: #fff; border-radius: 6px; font-size: 14px; font-weight: bold; flex-shrink: 0; }
 .sol-panel-bilgi-satir { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid #eee; font-size: 14px; color: #444; } .sol-panel-bilgi-satir strong { color: #111; text-align: right; }
