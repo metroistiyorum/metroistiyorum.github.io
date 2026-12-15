@@ -713,7 +713,20 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     border-radius: 6px;
     object-fit: contain;
 }
-    
+
+.hat-butonu:has(#t_brt) {
+    gap: 12px;
+    align-items: center;
+}
+
+.hat-butonu:has(#t_brt) img {
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    border-radius: 8px;
+    object-fit: contain;
+    flex-shrink: 0;
+}    
 .hat-butonu.alt-buton:has(img[src="./img/Kocaeli_Metro_logo.svg"]) {
     height: 60px;
     align-items: center;
@@ -1222,7 +1235,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     <div class="insa-wrapper">
         <div class="hat-butonu" onclick="sehirAltKolAcKapa('konyaProjeAltKollar', 'konyaSayfaIcerik')">
             <span>Proje Aşamasındaki Hatlar</span>
-            <img src="./proje3.png" alt="Konya" style="border-radius: 0;">
+            <img src="./img/proje3.png" alt="Konya" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="konyaProjeAltKollar">
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'KNY_T3', '#21A73F')"><span id="t_knyT3"></span><img src="./img/Konya_Tramvay_Logo.svg" alt="Konya Tramvayı Logo" style="border-radius: 0;"></div></div>
@@ -1236,7 +1249,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     <div class="insa-wrapper">
         <div class="hat-butonu" onclick="sehirAltKolAcKapa('kayseriIsletmeAltKollar', 'kayseriSayfaIcerik')">
             <span>İşletmedeki Hatlar</span>
-            <img src="./işletme3.png" alt="Kayseri" style="border-radius: 0;">
+            <img src="./isletme3.png" alt="Kayseri" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="kayseriIsletmeAltKollar">
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'KAY_T1', '#dce3e9')"><span id="t_kayT1"></span><img src="./img/Kayseray_T1_Hattı_Logosu_Remake.png" alt="T1 Logosu" style="border-radius: 0;"></div></div>
@@ -1329,7 +1342,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     <div class="insa-wrapper">
         <div class="hat-butonu" onclick="sehirAltKolAcKapa('aydinIsletmeAltKollar', 'aydinSayfaIcerik')">
             <span>İşletme Halindeki Hatlar</span>
-            <img src="./img/işletme3.png" alt="Aydın" style="border-radius: 0;">
+            <img src="./img/isletme3.png" alt="Aydın" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="aydinIsletmeAltKollar">
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'AYBAN', '#00A8E1')"><span id="t_ayban"></span><img src="./img/ayban2.png" alt="AYBAN" style="border-radius: 0;"></div></div>
@@ -1340,7 +1353,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     <div class="insa-wrapper">
         <div class="hat-butonu" onclick="sehirAltKolAcKapa('mersinProjeAltKollar', 'mersinSayfaIcerik')">
             <span>Proje Aşamasındaki Hatlar</span>
-            <img src="./img/proje3.html" alt="Mersin" style="border-radius: 0;">
+            <img src="./img/proje3.png" alt="Mersin" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="mersinProjeAltKollar">
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'MER_M1', '#e74c3c')"><span id="t_merM1"></span><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Istanbul_public_transport_-_M_symbol.svg" alt="BursaRay Logosu" style="border-radius: 0;"></div></div>
@@ -1474,7 +1487,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
                     <div class="alt-buton-wrapper">
                         <div class="hat-butonu alt-buton" onclick="haritaAc(event, 'BRT', '#E67E22')">
                             <span id="t_brt">Metrobüs</span>
-                            <img src="./img/Istanbul_BRT_Line_Symbol.svg" alt="Metrobüs Logosu">
+                            <img src="./img/metrobus.png" alt="Metrobüs Logosu">
                         </div>
                     </div>
                 </div>
@@ -2610,7 +2623,10 @@ const hatUzunluklari = {
 "KAY_T1": "27 km",
 "KAY_T2": "10 km",
 "KAY_T3": "30 km",
-"KAY_T4": "9.7 km",   
+"KAY_T4": "9.7 km",
+"KAY_T5": "16 km",
+
+"AYBAN": "29.5 km",
 
 };
 const tumHatlarVerisi = { "type": "FeatureCollection", "features": [
