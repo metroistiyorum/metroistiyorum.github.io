@@ -5334,7 +5334,7 @@ return m;
                    (isFizibilite ? "#8B00FC" : 
                    (isProje ? "#3498db" : "#27ae60"))));
         let isletmeciAdi = "";
-        if (isInsaat || isProje || ["M20", "M34", "M", "T", "m7Esenyurt"].includes(hatKodu)) {
+        if (isInsaat || isProje || isFizibilite || ["M20", "M34", "M", "T", "m7Esenyurt"].includes(hatKodu)) {
         isletmeciAdi = (typeof hatSorumlulari !== "undefined" && (hatSorumlulari[hatKodu] || hatSorumlulari[aK])) || "İBB";
         } else {
         isletmeciAdi = (typeof hatOperatorleri !== "undefined" && (hatOperatorleri[hatKodu] || hatOperatorleri[aK])) || "Metro İstanbul (İBB)";
