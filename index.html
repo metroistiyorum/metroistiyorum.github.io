@@ -1454,6 +1454,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
                             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'M7', '#FFB6C1')"><span id="t_m7"></span><img src="./img/Istanbul_M7_Line_Symbol.svg" alt="M7 Logosu"></div></div>
                             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'M8', '#000080')"><span id="t_m8"></span><img src="./img/Istanbul_M8_Line_Symbol.svg" alt="M8 Logosu"></div></div>
                             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'M9', '#FFD700')"><span id="t_m9"></span><img src="./img/Istanbul_M9_Line_Symbol.svg" alt="M9 Logosu"></div></div>
+                            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'M12', '#c9d200')"><span id="t_m12">M12</span><img src="./img/Istanbul_M12_Line_Symbol%20(1).svg" alt="M12 Logosu"></div></div>
                         </div>
                     </div>
                     <!-- TRAMVAY HATLARI -->
@@ -1541,16 +1542,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
                             </div>
                         </div>
                     </div>
-                    <div class="alt-buton-wrapper">
-                        <div class="hat-butonu alt-buton" onclick="balonAcKapa('m12Bilgi')"><span id="t_m12"></span><img src="./img/Istanbul_M12_Line_Symbol%20(1).svg" alt="M12 Logosu"></div>
-                        <div class="bilgi-balonu" id="m12Bilgi">
-                            <div class="ilerleme-alani"><div class="ilerleme-halkasi" style="background: conic-gradient(#c9d200 97.5%, #e0e0e0 0);"><div class="ilerleme-ic" style="color: #c9d200;">%94.7</div></div></div>
-                            <div class="bilgi-metin-alani">
-                                <div class="bilgi-ust-metin">Bu hafta gerçekleşecek açılış öncesi son kontroller yapılıyo ve çıkış yapılarının kaplamaları tamamlanıyor<div style="margin-top: 8px; font-weight: bold; color: #555; display: flex; align-items: center; justify-content: space-between;"><span>13 km &nbsp;|&nbsp; 11 istasyon</span><span style="color: #c9d200; cursor: pointer; text-decoration: underline; font-size: 13px;" onclick="haritaAc(event, 'M12', '#c9d200')">Güzergahı Göster</span></div></div>
-                                <div class="bilgi-alt-metin"><div class="hedef-tarih"><strong>Resmi Açılış Hedefi:</strong> <span style="color: #27ae60;">19 Aralık</span></div><div class="tahmin-tarih"><strong>Tutarlı Tahmin:</strong> <span style="color: #e67e22;">19 Aralık</span></div></div>
-                            </div>
-                        </div>
-                    </div>
+                    
                     <div class="alt-buton-wrapper">
                         <div class="hat-butonu alt-buton" onclick="balonAcKapa('m10Bilgi')"><span id="t_m10"></span><img src="./img/Istanbul_M10_Line_Symbol.svg" alt="M10 Logosu"></div>
                         <div class="bilgi-balonu" id="m10Bilgi">
@@ -1897,8 +1889,8 @@ function tarihceGuncelle(hatKodu) {
 let haritaYuklendi = false, map, lineGroup, arkaPlanGroup, stationMarkers = {};
 
 const BOLGESEL_HAT_GRUPLARI = {
-    istIsletme:   { ad: "İstanbul İşletmedeki",   kodlar: ["M1A", "M1B", "M2", "M2_SEYRANTEPE", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M11", "T1", "T2", "T3", "T4", "T5", "B1", "B2", "U3", "F1", "F2", "F3", "F4"] },
-    istInsa:      { ad: "İstanbul İnşa Halindeki", kodlar: ["M1B_HALKALI", "M7_KABATAS", "M7_KSS", "M10", "M12", "M13", "M14", "M14_UMRANIYE", "T7"] },
+    istIsletme:   { ad: "İstanbul İşletmedeki",   kodlar: ["M1A", "M1B", "M2", "M2_SEYRANTEPE", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M11", "M12", "T1", "T2", "T3", "T4", "T5", "B1", "B2", "U3", "F1", "F2", "F3", "F4"] },
+    istInsa:      { ad: "İstanbul İnşa Halindeki", kodlar: ["M1B_HALKALI", "M7_KABATAS", "M7_KSS", "M10", "M13", "M14", "M14_UMRANIYE", "T7"] },
     istProje:     { ad: "İstanbul Proje",          kodlar: ["M4ICMELER", "M4KURTKOY", "M5KURTKOY", "M7ESENYURT", "M13SOGUTLUCESME", "M20", "M34", "M", "T"] },
     istFizibilite:{ ad: "İstanbul Fizibilite",     kodlar: ["M_MALTEPE", "M_KARTAL", "M_AMBARLI", "M7SAADETDERE", "M2SARIYER", "M_INCIRLI", "M_VEZNECILER", "MITUKAGITHANE", "T_ESENLER","T_KAYISDAGI","F5" ] },
     ankIsletme:   { ad: "Ankara İşletmedeki",     kodlar: ["ANK_A1", "ANK_M123", "ANK_M4", "ANK_B1"] },
@@ -1987,7 +1979,7 @@ function digerHatlariGosterGizle() {
 }
 
 const hatOperatorleri = { 
-    "M1A": "Metro İstanbul", "M1B": "Metro İstanbul", "M2": "Metro İstanbul", "M3": "Metro İstanbul", "M4": "Metro İstanbul", "M5": "Metro İstanbul", "M6": "Metro İstanbul", "M7": "Metro İstanbul", "M8": "Metro İstanbul", "M9": "Metro İstanbul", "M11": "TCDD Taşımacılık", "M13": "Metro İstanbul", 
+    "M1A": "Metro İstanbul", "M1B": "Metro İstanbul", "M2": "Metro İstanbul", "M3": "Metro İstanbul", "M4": "Metro İstanbul", "M5": "Metro İstanbul", "M6": "Metro İstanbul", "M7": "Metro İstanbul", "M8": "Metro İstanbul", "M9": "Metro İstanbul", "M11": "TCDD Taşımacılık", "M12": "Metro İstanbul", "M13": "Metro İstanbul", 
     "B1": "TCDD Taşımacılık", "B2": "TCDD Taşımacılık", "U3": "TCDD Taşımacılık",
     "T1": "Metro İstanbul", "T2": "İETT", "T3": "Metro İstanbul", "T4": "Metro İstanbul", "T5": "Metro İstanbul",
     "F1": "Metro İstanbul", "F2": "İETT", "F3": "Metro İstanbul", "F4": "Metro İstanbul",
@@ -2096,7 +2088,6 @@ const hatYuklenicileri = {
 const hatSorumlulari = {
     "M7_Kss": "İBB Raylı Sistemler Daire Başkanlığı",
     "M7_Kabatas": "İBB Raylı Sistemler Daire Başkanlığı",
-    "M12": "İBB Raylı Sistemler Daire Başkanlığı",
     "M10": "İBB Raylı Sistemler Daire Başkanlığı",
     "M1B_Halkali": "İBB Raylı Sistemler Daire Başkanlığı",
     "M13": "İBB Raylı Sistemler Daire Başkanlığı",
@@ -2205,6 +2196,7 @@ const hatDurumlari = {
     "M8": "Aktif İşletmede",
     "M9": "Aktif İşletmede",
     "M11": "Aktif İşletmede",
+    "M12": "Aktif İşletmede",
     "T1": "Aktif İşletmede",
     "T2": "Aktif İşletmede",
     "T3": "Geçici Olarak Kapalı",
